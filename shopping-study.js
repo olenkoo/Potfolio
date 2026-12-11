@@ -1,7 +1,7 @@
 const caseStudy = {
-  label: "MOST / Architecture & public space",
+  label: "Architecture & public space",
   title: "Happy Mall",
-  subtitle: "Rivne, Ukraine",
+  subtitle: "Ukraine",
   sections: [
     { title: "A neighbourhood anchor", copy: "The project combines the architecture and landscape of Happy Mall into one public-facing place. Rather than treating the building as a typical shopping centre, the design establishes it as a neighbourhood anchor with an active public space.", images: ["assets/case-studies/shopping-centre/01-1yKe_8sC3FNtUafWMA81bS0819PV6_EJ-gallery.jpg", "assets/case-studies/shopping-centre/02-4GdIQLmIkm-QmFQA0OkgPAEXMNaAjAId-gallery.jpg", "assets/case-studies/shopping-centre/03-6RE0wTrEEtwTCkG8pGNnt63eMcMIxt_O-gallery.jpg"] },
     { title: "Planning & access", copy: "A wide pedestrian square was formed in front of the main facade, linking the mall with neighbouring housing, public-transport stops and the park. Parking and circulation were reorganised to make room for a direct, barrier-free route from the park.", images: ["assets/case-studies/shopping-centre/06-RfEsT8uic5257WF2Z1hNhMGxGBOX7bPx-gallery.jpg", "assets/case-studies/shopping-centre/09-W93JIcvoa2Rj6UzgSiqbr8Xt0zIHcX4b-gallery.jpg", "assets/case-studies/shopping-centre/12-b2MokDlh5BtyNutuGHSlkuJ0FKL7wT2j-gallery.jpg"] },

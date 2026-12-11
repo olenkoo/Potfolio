@@ -8,31 +8,4 @@ document.querySelector('#landscape').innerHTML = `
   <section class="landscape-block"><a class="text-link" href="landscape-design.html">← All landscape projects</a></section>`;
 document.querySelector('#year').textContent = new Date().getFullYear();
 
-const lightbox = document.createElement('div');
-lightbox.className = 'lightbox';
-lightbox.hidden = true;
-lightbox.innerHTML = '<button type="button" class="lightbox-close" aria-label="Close">×</button><button type="button" class="lightbox-nav lightbox-prev" aria-label="Previous image">‹</button><img alt=""><button type="button" class="lightbox-nav lightbox-next" aria-label="Next image">›</button><p class="lightbox-count"></p>';
-document.body.append(lightbox);
-const lightboxImage = lightbox.querySelector('img');
-let current = 0;
-const show = (index) => {
-  current = (index + landscape.images.length) % landscape.images.length;
-  lightboxImage.src = landscape.images[current];
-  lightboxImage.alt = `${landscape.title}: visualisation ${current + 1}`;
-  lightbox.querySelector('.lightbox-count').textContent = `${current + 1} / ${landscape.images.length}`;
-};
-const close = () => { lightbox.hidden = true; document.body.style.overflow = ''; };
-document.querySelectorAll('.gallery-thumb').forEach((thumb) => thumb.addEventListener('click', () => { show(Number(thumb.dataset.index)); lightbox.hidden = false; document.body.style.overflow = 'hidden'; }));
-lightbox.querySelector('.lightbox-prev').addEventListener('click', () => show(current - 1));
-lightbox.querySelector('.lightbox-next').addEventListener('click', () => show(current + 1));
-lightbox.querySelector('.lightbox-close').addEventListener('click', close);
-lightbox.addEventListener('click', (event) => { if (event.target === lightbox) close(); });
-document.addEventListener('keydown', (event) => {
-  if (lightbox.hidden) return;
-  if (event.key === 'Escape') close();
-  if (event.key === 'ArrowLeft') show(current - 1);
-  if (event.key === 'ArrowRight') show(current + 1);
-});
-let touchStartX = 0;
-lightbox.addEventListener('touchstart', (event) => { touchStartX = event.changedTouches[0].clientX; }, { passive: true });
-lightbox.addEventListener('touchend', (event) => { const distance = event.changedTouches[0].clientX - touchStartX; if (Math.abs(distance) > 50) show(current + (distance < 0 ? 1 : -1)); });
+setupLightbox(landscape.images, landscape.title);
