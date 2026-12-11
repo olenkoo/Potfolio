@@ -31,3 +31,4 @@ h1 em,h2 em { font-style:normal; }.hero h1,.page-intro h1,.case-hero h1 { font-w
 .about-portrait { display:block; width:100%; max-width:320px; aspect-ratio:4/5; margin-top:48px; object-fit:cover; }
 .case-images .gallery-thumb { display:block; width:100%; }
 .back-link { display:block; padding:16px clamp(24px,5vw,76px); border-bottom:1px solid var(--line); font:500 12px/1 var(--font); text-transform:uppercase; letter-spacing:.06em; }.back-link:hover { color:var(--green); }
+.about-portrait { object-position:45% 30%; }
