@@ -1,0 +1,6 @@
+// Homepage collection pages. Add new collections here as the portfolio grows.
+const projects = [
+  { title: "Architectural Drawings for Municipal Permit Applications", category: "01 / Bouwplan24", location: "The Netherlands · 5 projects", description: "Construction and overview drawings for facade alterations, extensions and renovations prepared for municipal permit applications.", image: "assets/permit-drawings/leidsestraat-hero-crop.jpg", href: "permit-drawings.html", linkLabel: "View 5 projects" },
+  { title: "Urban Design & Landscape Architecture", category: "02 / Urban design", location: "Ukraine · 3 featured projects", description: "Public-space and landscape projects, including the design of a central city square for a city of 250,000 inhabitants.", image: "assets/urban-design/playground/cover.jpg", href: "urban-design.html", linkLabel: "View selected work" },
+  { title: "Residential Outdoor Spaces & Private Gardens", category: "03 / Landscape design", location: "Private gardens · 5 projects", description: "Residential outdoor spaces and private gardens, from visualisations and walkthrough videos to full technical drawing sets.", image: "assets/landscapes/lakeside/01.jpg", href: "landscape-design.html", linkLabel: "View 5 projects" }
+];
