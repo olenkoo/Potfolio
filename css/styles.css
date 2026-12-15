@@ -35,3 +35,6 @@ h1 em,h2 em { font-style:normal; }.hero h1,.page-intro h1,.case-hero h1 { font-w
 .case-images img { height:auto; max-height:none; }
 @media (max-width:700px) { .site-header { flex-wrap:wrap; gap:12px; } nav { flex-wrap:wrap; row-gap:10px; } }
 .lang-switch { display:flex; gap:10px; }.lang-switch [aria-current] { padding-bottom:2px; border-bottom:1px solid currentColor; }.lang-switch a { opacity:.55; }.lang-switch a:hover { opacity:1; }
+.hero { background:linear-gradient(90deg,rgb(246 245 240 / .93) 0%,rgb(246 245 240 / .8) 45%,rgb(246 245 240 / 0) 85%),url("../assets/urban-design/shopping-centre/cover.jpg") center/cover; }
+@media (max-width:700px) { .hero { background:linear-gradient(180deg,rgb(246 245 240 / .95) 0%,rgb(246 245 240 / .8) 100%),url("../assets/urban-design/shopping-centre/cover.jpg") center/cover; } }
+.hero h1 { max-width:700px; }.hero-bottom .text-link { padding:10px 14px; border:1px solid var(--ink); background:var(--paper); }
