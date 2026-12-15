@@ -3,14 +3,14 @@ function setupLightbox(images, title) {
   const lightbox = document.createElement('div');
   lightbox.className = 'lightbox';
   lightbox.hidden = true;
-  lightbox.innerHTML = '<button type="button" class="lightbox-close" aria-label="Close">×</button><button type="button" class="lightbox-nav lightbox-prev" aria-label="Previous image">‹</button><img alt=""><button type="button" class="lightbox-nav lightbox-next" aria-label="Next image">›</button><p class="lightbox-count"></p>';
+  lightbox.innerHTML = `<button type="button" class="lightbox-close" aria-label="${t('Close')}">×</button><button type="button" class="lightbox-nav lightbox-prev" aria-label="${t('Previous image')}">‹</button><img alt=""><button type="button" class="lightbox-nav lightbox-next" aria-label="${t('Next image')}">›</button><p class="lightbox-count"></p>`;
   document.body.append(lightbox);
   const lightboxImage = lightbox.querySelector('img');
   let current = 0;
   const show = (index) => {
     current = (index + images.length) % images.length;
-    lightboxImage.src = images[current];
-    lightboxImage.alt = `${title}: visualisation ${current + 1}`;
+    lightboxImage.src = asset(images[current]);
+    lightboxImage.alt = `${t(title)}: ${t('visualisation')} ${current + 1}`;
     lightbox.querySelector('.lightbox-count').textContent = `${current + 1} / ${images.length}`;
   };
   const close = () => { lightbox.hidden = true; document.body.style.overflow = ''; };

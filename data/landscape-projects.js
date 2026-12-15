@@ -401,4 +401,4 @@ const landscapes = [
     ]
   }
 ];
-const projects = landscapes.map((l) => ({ title: l.title, category: "Residential landscape design", location: `Private garden · ${l.drawings.length} drawings`, description: l.description, image: l.images[0], href: `landscape-project.html?p=${l.slug}`, linkLabel: "View project" }));
+const projects = landscapes.map((l) => ({ title: l.title, category: t("Residential landscape design"), location: `${t("Private garden")} · ${l.drawings.length} ${t("drawings")}`, description: l.description, image: l.images[0], href: `landscape-project.html?p=${l.slug}`, linkLabel: "View project" }));

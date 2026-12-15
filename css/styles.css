@@ -33,3 +33,5 @@ h1 em,h2 em { font-style:normal; }.hero h1,.page-intro h1,.case-hero h1 { font-w
 .back-link { display:block; padding:16px clamp(24px,5vw,76px); border-bottom:1px solid var(--line); font:500 12px/1 var(--font); text-transform:uppercase; letter-spacing:.06em; }.back-link:hover { color:var(--green); }
 .about-portrait { object-position:45% 30%; }
 .case-images img { height:auto; max-height:none; }
+@media (max-width:700px) { .site-header { flex-wrap:wrap; gap:12px; } nav { flex-wrap:wrap; row-gap:10px; } }
+.lang-switch { display:flex; gap:10px; }.lang-switch [aria-current] { padding-bottom:2px; border-bottom:1px solid currentColor; }.lang-switch a { opacity:.55; }.lang-switch a:hover { opacity:1; }
